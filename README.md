@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="assets/header.png" width="100%" alt="Sunita Jangid - Data Analyst">
+ <p align="center">
+  <img src="Sunita%20Jangid_%20Data%20Insights%20in%20Motion.png" width="100%" alt="Sunita Jangid - Data Analyst">
 </p>
 
 # Hi, I'm Sunita Jangid 👋
