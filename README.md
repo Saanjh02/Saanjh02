@@ -19,10 +19,15 @@ I'm continuously strengthening my technical skills and building projects that re
 ## 🛠️ Technical Skills
 
 -**Data Analytics:** Data cleaning, exploratory data analysis, trend analysis, and business insights.
+
 -**Business Intelligence:** Power BI dashboards, DAX, data modeling, KPI reporting, and data storytelling.
+
 -**Data Transformation:** SQL, dbt, BigQuery, ETL/ELT, and dimensional modeling.
+
 -**Programming:** Python, Pandas, NumPy, and data visualization.
+
 -**Databases:** MySQL, SQL Server, and BigQuery.
+
 
 ## 📊 Featured Projects
 
