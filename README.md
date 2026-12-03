@@ -2,12 +2,12 @@
   <img src="Sunita%20Jangid_%20Data%20Insights%20in%20Motion.png" width="100%" alt="Sunita Jangid - Data Analyst">
 </p>
 
-# Hi, I'm Sunita Jangid 👋
-Data Analyst | Business Intelligence | Analytics Engineering
+# Hi, I'm Sunita Jangid 
+## Data Analyst | Business Intelligence | Analytics Engineering | AI
 
-Welcome to my data analytics portfolio!
-
-I enjoy transforming data into meaningful insights and creating interactive dashboards that help support data-driven decisions.
+I'm an aspiring Data Analyst with a Master's degree in Mathematics and professional experience as a Programmer Analyst at Cognizant.
+I enjoy exploring data, identifying patterns, solving business problems, and building interactive dashboards that turn complex information into meaningful insights.My focus is on developing practical, end-to-end analytics projects using SQL, Python, Power BI, dbt, and BigQuery.
+I'm continuously strengthening my technical skills and building projects that reflect real-world business scenarios.
 
 ## 👩‍💻 About Me
 
