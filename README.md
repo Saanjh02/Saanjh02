@@ -24,6 +24,15 @@ I'm continuously strengthening my technical skills and building projects that re
 - **Programming:** Python, Pandas, NumPy, and data visualization.
 - **Databases:** MySQL, SQL Server, and BigQuery.
 
+## Professional Experience
+
+**Programmer Analyst —** Cognizant Technology Solutions
+
+**March 2022 – May 2024**
+- Worked in a banking technology environment.
+- Gained experience in software testing and quality assurance.
+- Worked with banking applications and business processes.
+- Developed analytical thinking, problem-solving, and technical skills.
 
 ## 📊 Featured Projects
 
