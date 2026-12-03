@@ -11,10 +11,10 @@ I'm continuously strengthening my technical skills and building projects that re
 
 ## 👩‍💻 About Me
 
-- 📊 Interested in Data Analytics and Business Intelligence
-- 📈 Building hands-on projects using Power BI, SQL, Excel, and Python
-- 🧠 Experienced in software testing and working with banking-domain projects
-- 🌱 Currently expanding my skills through real-world data analytics projects
+- Interested in Data Analytics and Business Intelligence
+- Building hands-on projects using Power BI, SQL, Excel, and Python
+- Experienced in software testing and working with banking-domain projects
+- Currently expanding my skills through real-world data analytics projects
 
 ## 🛠️ Technical Skills
 
@@ -27,7 +27,7 @@ I'm continuously strengthening my technical skills and building projects that re
 
 ## 📊 Featured Projects
 
-### 🚲 AdventureWorks Power BI Dashboard
+### AdventureWorks Power BI Dashboard
 
 An interactive Power BI dashboard built using the AdventureWorks dataset to analyze business performance, sales trends, products, customers, and returns.
 
@@ -43,7 +43,7 @@ An interactive Power BI dashboard built using the AdventureWorks dataset to anal
 
 🔗 **[View Project on GitHub](https://github.com/Saanjh02/AdventureWorks-PowerBI-Project)**
 
-### 🛒 Maven Market Power BI Dashboard
+### Maven Market Power BI Dashboard
 
 A Power BI project focused on analyzing Maven Market business data and creating interactive dashboards to track key performance metrics and trends.
 
@@ -59,7 +59,7 @@ A Power BI project focused on analyzing Maven Market business data and creating 
 🔗 **[View Project on GitHub](https://github.com/Saanjh02/Maven-Market-Power-BI)**
 
 
-### 🛍️ E-Commerce Sales Transactions Analysis
+### E-Commerce Sales Transactions Analysis
 
 A T-SQL project focused on analyzing e-commerce sales transaction data using SQL queries to extract meaningful business insights.
 
@@ -75,20 +75,30 @@ A T-SQL project focused on analyzing e-commerce sales transaction data using SQL
 🔗 **[View Project on GitHub](https://github.com/Saanjh02/E-commerce-Sales-Transactions)**
 
 
-### 📚 Library System Management
+## 🛒 Olist E-commerce Analytics
 
-A T-SQL database project designed to manage and analyze library-related data using relational database concepts.
+An end-to-end analytics project on the public Olist Brazilian e-commerce dataset (about 100,000 orders). It covers sales performance, customer behavior, product trends, seller performance, delivery efficiency, and customer satisfaction, from raw data in BigQuery to a 5-page Power BI dashboard.
 
 **Key Highlights:**
-- Worked with relational database tables and relationships
-- Created and executed T-SQL queries
-- Used joins, filtering, grouping, and aggregate functions
-- Managed and analyzed library-related records
-- Applied SQL concepts to practical database scenarios
 
-**Tools Used:** T-SQL | SQL Server | Database Management
+* Loaded and explored the 9 raw e-commerce tables in **Google BigQuery**.
+* Used **dbt** to build staging, intermediate, and mart models, ending in a **star schema** (2 fact tables, 4 dimensions).
+* Applied SQL transformations, data cleaning, and data quality tests, and documented the data lineage in dbt.
+* Built a Power BI data model with **DAX measures** and a 5-page interactive dashboard (overview, delivery & satisfaction, products & sellers, customers, and a category drill-through).
+* Validated the dashboard against the data model with DAX queries and fixed three issues (a wrong filter on a KPI card, blank vs 0% values, and a chart title).
 
-🔗 **[View Project on GitHub](https://github.com/Saanjh02/Library-System-Management_P2)**
+**Key Insights:**
+
+* 💰 **R$13.18M** revenue across 99,092 orders (Jan 2017 – Aug 2018). Growth was fast in 2017, then flattened in 2018.
+* 🚚 **Late deliveries hurt reviews:** late orders average **2.57 stars** against **4.29** for on-time orders, and 56% of late orders get a 1–2 star review (12% for on-time).
+* 📍 **Rio de Janeiro** has about 13% of delivered orders but **21% of all late orders**, so it is the biggest fixable delivery problem.
+* 🛣️ **Distance matters:** cross-state orders are late 9.3% of the time, against 6.1% for same-state orders.
+* 🔁 **97% of customers buy only once.** Repeat customers are just 5.8% of revenue, which points to a clear growth opportunity.
+
+**Tools Used:** SQL | Google BigQuery | dbt | Power BI | DAX | Git | GitHub
+
+🔗 **[View Project on GitHub](https://github.com/Saanjh02/Olist-Ecommerce-Analytics)**
+
 
 ## 🏆 Certifications
 
