@@ -1,6 +1,9 @@
-# Hi, I'm Sunita Jangid 👋
+<p align="center">
+  <img src="assets/header.png" width="100%" alt="Sunita Jangid - Data Analyst">
+</p>
 
-### Data Analyst | Power BI | SQL | Excel | Python
+# Hi, I'm Sunita Jangid 👋
+Data Analyst | Business Intelligence | Analytics Engineering
 
 Welcome to my data analytics portfolio!
 
