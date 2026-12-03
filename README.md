@@ -24,7 +24,7 @@ I'm continuously strengthening my technical skills and building projects that re
 - **Programming:** Python, Pandas, NumPy, and data visualization.
 - **Databases:** MySQL, SQL Server, and BigQuery.
 
-## Professional Experience
+ ## Professional Experience
 
 **Programmer Analyst —** Cognizant Technology Solutions
 
