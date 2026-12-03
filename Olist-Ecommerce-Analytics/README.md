@@ -1,5 +1,4 @@
-                               ** # Olist E-Commerce Analytics:**
-                                    BigQuery → dbt → Power BI
+   # Olist E-Commerce Analytics: BigQuery → dbt → Power BI
 
 
 > An end-to-end analytics project on the public **Olist Brazilian E-Commerce dataset**: raw CSV files loaded into BigQuery, cleaned and modelled with dbt Cloud into a star schema, then analysed in a 5-page Power BI dashboard.
