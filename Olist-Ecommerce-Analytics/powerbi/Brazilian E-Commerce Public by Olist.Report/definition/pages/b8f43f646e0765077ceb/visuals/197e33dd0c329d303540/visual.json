@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "Measures_.Total Revenue",
-              "nativeQueryRef": "Total Revenue"
+              "nativeQueryRef": "Total Revenue",
+              "displayName": "Total Revenue"
             }
           ]
         }

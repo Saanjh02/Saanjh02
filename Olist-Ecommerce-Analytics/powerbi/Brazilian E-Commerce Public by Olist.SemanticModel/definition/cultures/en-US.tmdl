@@ -6904,6 +6904,52 @@ cultureInfo en-US
 			    }
 			  },
 			  "Relationships": {
+			    "fct_order_item_has_dim_product": {
+			      "Binding": {
+			        "ConceptualEntity": "fct_order_items"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fct_order_item": {
+			          "Target": {
+			            "Entity": "fct_order_item"
+			          }
+			        },
+			        "dim_product": {
+			          "Target": {
+			            "Entity": "dim_product"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fct_order_item"
+			            },
+			            "Object": {
+			              "Role": "dim_product"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fct_order_items_have_dim_products"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_product"
+			            },
+			            "Object": {
+			              "Role": "fct_order_item"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_products_have_fct_order_items"
+			        }
+			      ]
+			    },
 			    "fct_order_item_has_dim_customer": {
 			      "Binding": {
 			        "ConceptualEntity": "fct_order_items"
@@ -9877,52 +9923,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_sellers_have_fct_order_items"
-			        }
-			      ]
-			    },
-			    "fct_order_item_has_dim_product": {
-			      "Binding": {
-			        "ConceptualEntity": "fct_order_items"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fct_order_item": {
-			          "Target": {
-			            "Entity": "fct_order_item"
-			          }
-			        },
-			        "dim_product": {
-			          "Target": {
-			            "Entity": "dim_product"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fct_order_item"
-			            },
-			            "Object": {
-			              "Role": "dim_product"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fct_order_items_have_dim_products"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_product"
-			            },
-			            "Object": {
-			              "Role": "fct_order_item"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_products_have_fct_order_items"
 			        }
 			      ]
 			    },
